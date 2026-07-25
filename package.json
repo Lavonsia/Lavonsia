@@ -1,0 +1,17 @@
+{
+  "name": "ai-virtual-patient-simulator-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend API for an AI Virtual Patient Simulator hackathon project.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev:backend": "node server.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd frontend && npm install",
+    "vercel-build": "cd frontend && npm install && npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
