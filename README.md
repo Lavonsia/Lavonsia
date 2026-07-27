@@ -1,230 +1,227 @@
-# AI Virtual Patient Simulator Backend
+# Lavonsia ✨ - Virtual Patient Simulator Backend
 
-Backend API for a virtual patient simulator that supports:
+Welcome to the backend API for the Lavonsia ✨ virtual patient simulator. I built this backend to provide a lightweight, flexible, and robust foundation for medical training applications. 
 
-- case discovery
-- session creation
-- patient conversation
-- diagnosis evaluation
-- optional Gemini-powered patient replies
-- optional Supabase persistence
-- faculty analytics endpoints
-- structured clinical analysis output
+This API supports:
+- Case discovery
+- Session creation
+- Real-time patient conversation
+- Comprehensive diagnosis evaluation
+- Gemini-powered AI patient replies (with fallback)
+- Persistent storage via Supabase (optional)
+- Faculty analytics endpoints
+- Structured clinical analysis output
 
-This backend is intentionally dependency-light and runs on Node.js only, so it is easy to start during a hackathon.
+The architecture is intentionally dependency-light and runs purely on Node.js, making it extremely easy to spin up, extend, and deploy.
 
-## Run the API
+---
 
-You can keep your config in environment variables. A sample is provided in `.env.example`.
-The backend also auto-loads `.env` and `.env.local` from the project root.
+## Architecture Overview
 
-Set your Gemini key first:
+The system is designed to be modular, separating the API layer, AI integration, and storage mechanisms.
+
+```mermaid
+graph TD
+    Client[Frontend Application] -->|HTTP REST| API[Node.js Express API]
+    
+    subgraph Backend Core
+        API --> SimLogic[Simulator Service]
+        SimLogic --> Gemini[Gemini API Service]
+        API --> StorageLayer[Storage Interface]
+    end
+    
+    StorageLayer --> InMemory[(In-Memory Store)]
+    StorageLayer --> Supabase[(Supabase PostgreSQL)]
+    
+    Gemini -.->|External API| LLM[Google Gemini Model]
+```
+
+**Key Components:**
+1. **API Layer (`server.js`)**: Handles HTTP routing, rate-limiting, and validation.
+2. **Simulation Logic (`src/services/simulator.js`)**: Orchestrates the fallback logic between scripted responses and AI-powered dynamic interactions.
+3. **Storage Abstraction (`src/storage/`)**: Automatically detects your environment and uses Supabase if configured, otherwise falling back to transient in-memory storage for easy local testing.
+
+---
+
+## Getting Started
+
+You can manage your configuration using environment variables. A sample is provided in `.env.example`. The backend automatically loads `.env` and `.env.local` files from the project root.
+
+### 1. Configure the AI Model
+Set your Gemini API key to enable dynamic patient responses:
 
 ```powershell
 $env:GEMINI_API_KEY="your_key_here"
 ```
 
-Default model:
-
-- `gemini-3-pro-preview`
-
-Optional model override:
-
+The default model is `gemini-3-pro-preview`. If you need to override it, set:
 ```powershell
 $env:GEMINI_MODEL="gemini-3-pro-preview"
 ```
 
-If you want persistent storage with Supabase, also set:
+### 2. Configure Storage (Optional)
+By default, the backend runs entirely in memory. For persistent storage using Supabase, set the following:
 
 ```powershell
 $env:SUPABASE_URL="https://your-project.supabase.co"
 $env:SUPABASE_SERVICE_ROLE_KEY="your_service_role_key"
 ```
 
-Then start the API:
+### 3. Run the API
+Start the server:
 
 ```powershell
 node server.js
 ```
+The API will be available at `http://localhost:3000`. You can change the port by setting `$env:PORT=4000`.
 
-The API starts on `http://localhost:3000` by default.
+---
 
-Storage mode:
+## Supabase Setup (For Production/Persistence)
 
-- If `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` are set, the backend uses Supabase
-- Otherwise it falls back to in-memory storage
+If you decide to use Supabase, follow these steps to configure your database:
 
-## Supabase Setup
+1. Create a new Supabase project.
+2. Open the SQL editor in your Supabase dashboard.
+3. Run the schema script provided in `supabase/schema.sql`.
+4. Copy your project URL and service role key.
+5. Set `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` in your environment.
+6. Restart the backend.
 
-1. Create a Supabase project
-2. Open the SQL editor
-3. Run the schema from `supabase/schema.sql`
-4. Copy your project URL
-5. Copy your service role key
-6. Set `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` in your environment
-7. Start the backend
+> [!WARNING]  
+> **Security Note:** Only use the `SUPABASE_SERVICE_ROLE_KEY` on the backend. Never expose this key in your frontend application. If you expose admin endpoints publicly, it is highly recommended to also set an `ADMIN_API_KEY`.
 
-Important:
+---
 
-- Use the service role key only on the backend
-- Do not expose it in the frontend
-- `ADMIN_API_KEY` is optional, but recommended if you expose admin endpoints publicly
+## API Endpoints Reference
 
-You can change the port with:
+### Health & Admin
 
-```powershell
-$env:PORT=4000
-node server.js
-```
+*   **`GET /health`**
+    Returns the backend status and reports the currently active storage mode (Memory vs Supabase).
 
-## API Endpoints
+*   **`GET /api/admin/analytics`**
+    Provides faculty-level insights including total sessions, evaluated sessions, average scores, case breakdowns, and recent activity. *(Requires `x-admin-key` header if `ADMIN_API_KEY` is set).*
 
-### `GET /health`
+*   **`GET /api/admin/sessions?limit=20`**
+    Fetches recent sessions for review. *(Requires `x-admin-key` header if `ADMIN_API_KEY` is set).*
 
-Returns backend status.
+### Cases & Sessions
 
-It also reports the current storage mode.
+*   **`GET /api/cases`**
+    Retrieves a list of all available virtual patient cases.
 
-### `GET /api/admin/analytics`
+*   **`GET /api/cases/:caseId`**
+    Retrieves details for a specific case by its ID.
 
-Returns:
+*   **`POST /api/sessions`**
+    Creates a new training session.
+    *Request Body:*
+    ```json
+    {
+      "caseId": "case-1",
+      "learnerName": "Sara"
+    }
+    ```
 
-- total sessions
-- evaluated sessions
-- average score
-- case breakdown
-- recent sessions
+*   **`GET /api/sessions/:sessionId`**
+    Retrieves the full state of a session, including the chat transcript and the latest evaluation.
 
-If `ADMIN_API_KEY` is set, pass it as the `x-admin-key` header.
+*   **`POST /api/sessions/:sessionId/messages`**
+    Sends a learner's question to the virtual patient and returns the patient's reply.
+    *Request Body:*
+    ```json
+    {
+      "message": "How long have you had the fever and cough?"
+    }
+    ```
+    *(Note: If `GEMINI_API_KEY` is set, responses are generated dynamically via AI. Otherwise, it falls back to local scripted logic).*
 
-### `GET /api/admin/sessions?limit=20`
+*   **`POST /api/sessions/:sessionId/evaluate`**
+    Evaluates the learner's submitted diagnosis and clinical reasoning.
+    *Request Body:*
+    ```json
+    {
+      "diagnosis": "Community acquired pneumonia",
+      "reasoning": "Fever, cough, pleuritic pain, and shortness of breath suggest pneumonia."
+    }
+    ```
+    *(Note: Output includes likely diagnosis, differentials, red flags, missed expected questions, recommended tests, and communication guidance).*
 
-Returns recent sessions for faculty/admin review.
+---
 
-If `ADMIN_API_KEY` is set, pass it as the `x-admin-key` header.
+## Suggested Frontend Integration Flow
 
-### `GET /api/cases`
+When building a client application against this API, I recommend the following flow:
 
-Returns all available virtual patient cases.
+1. Fetch available cases (`GET /api/cases`).
+2. Allow the user to select a case.
+3. Initialize the session (`POST /api/sessions`).
+4. Render the returned initial patient messages.
+5. Loop: Send learner questions (`POST /api/sessions/:sessionId/messages`) and append responses to the chat UI.
+6. On completion, submit the final diagnosis (`POST /api/sessions/:sessionId/evaluate`).
+7. (Optional) Poll or refresh session data (`GET /api/sessions/:sessionId`).
 
-### `GET /api/cases/:caseId`
-
-Returns one case by ID.
-
-### `POST /api/sessions`
-
-Creates a new training session.
-
-Request body:
-
-```json
-{
-  "caseId": "case-1",
-  "learnerName": "Sara"
-}
-```
-
-### `GET /api/sessions/:sessionId`
-
-Returns full session state including messages and latest evaluation.
-
-### `POST /api/sessions/:sessionId/messages`
-
-Sends a learner question and gets the patient reply.
-
-Request body:
-
-```json
-{
-  "message": "How long have you had the fever and cough?"
-}
-```
-
-Response note:
-
-- If `GEMINI_API_KEY` is configured, replies come from Gemini
-- If not, the backend falls back to local scripted patient logic
-
-### `POST /api/sessions/:sessionId/evaluate`
-
-Evaluates the learner's diagnosis and reasoning.
-
-Request body:
-
-```json
-{
-  "diagnosis": "Community acquired pneumonia",
-  "reasoning": "Fever, cough, pleuritic pain, and shortness of breath suggest pneumonia."
-}
-```
-
-Response note:
-
-- If Gemini is configured, evaluation feedback prefers Gemini output with local rubric fallback
-- If Gemini is not configured, evaluation uses the built-in rubric only
-- Evaluation now includes likely diagnosis, differentials, red flags, missed expected questions, recommended tests, and communication guidance
-
-## Suggested Frontend Flow
-
-1. Call `GET /api/cases`
-2. Let the user choose a case
-3. Call `POST /api/sessions`
-4. Render returned starter messages
-5. For every learner question call `POST /api/sessions/:sessionId/messages`
-6. When the learner submits diagnosis call `POST /api/sessions/:sessionId/evaluate`
-7. Optionally refresh with `GET /api/sessions/:sessionId`
+---
 
 ## Project Structure
 
-- `server.js` - HTTP server and routing
-- `src/data/cases.js` - virtual patient case bank
-- `src/services/simulator.js` - patient reply and evaluation logic
-- `src/services/gemini.js` - Gemini API integration
-- `src/storage/` - persistence adapters for memory and Supabase
-- `.env.example` - sample runtime configuration
-- `api-examples.http` - ready-made API requests for testing
-- `supabase/schema.sql` - database schema for sessions, messages, and evaluations
-- `Dockerfile` - container deployment setup
-- `render.yaml` - Render deployment config
+- `server.js` - Main HTTP server, middleware, and routing.
+- `src/data/cases.js` - The hardcoded virtual patient case bank.
+- `src/services/simulator.js` - Core logic for patient replies and evaluations.
+- `src/services/gemini.js` - LLM integration logic.
+- `src/storage/` - Persistence adapters (In-Memory and Supabase).
+- `.env.example` - Template for environment variables.
+- `api-examples.http` - Ready-made HTTP requests for local testing (use with VSCode REST Client).
+- `supabase/schema.sql` - Database schema definitions.
+- `Dockerfile` / `render.yaml` - Container and deployment configuration.
 
-## Outside Integrations You Can Add Later
+---
 
-This backend is a good base for external integrations:
+## Roadmap & Future Enhancements
 
-- OpenAI or Azure OpenAI
-- Gemini
-  Already supported through `GEMINI_API_KEY`
-- Supabase
-  Already supported for persistent session storage
-- Speech services
-  Add speech-to-text and text-to-speech for voice consultations
-- Database
-  Persist sessions in PostgreSQL, Supabase, MongoDB, or Firebase
-- Authentication
-  Add student and faculty login with Clerk, Auth0, or Firebase Auth
-- LMS integration
-  Push scores and session reports into Moodle or Canvas
-- Clinical content review
-  Add faculty-authored rubrics and validated case content
+I've built this backend as a robust foundation. Depending on the project's needs, here is how we can scale it:
 
-## Recommended Next Backend Step
+### Production Hardening (Currently Implemented)
+- Request IDs (`x-request-id`) for tracing.
+- Strict input validation.
+- Basic rate limiting on write/admin endpoints.
+- Configurable CORS via `ALLOWED_ORIGIN`.
+- Protected admin endpoints via `ADMIN_API_KEY`.
+- Safe security headers.
 
-If you want, the best next version is:
+### Phase 1: Core Systems (Completed)
+- Supabase persistence layer.
+- AI patient simulation with gracefully handled fallbacks.
+- Structured clinical analysis (differentials, red flags, communication goals).
+- Faculty analytics.
 
-1. Finish Supabase live configuration
-2. Restore live Gemini usage by fixing project quota/billing
-3. Add authentication and role separation
-4. Add case authoring and admin tools
-5. Add faculty dashboards on top of the analytics endpoints
+### Phase 2: Data Collection
+To move beyond prompt engineering, we need to gather real-world data:
+- Expand the case bank across more specialties.
+- Accumulate faculty-reviewed chat transcripts.
+- Generate expert scoring labels, red-flag labels, and communication quality benchmarks.
 
-## Deploy Notes
+### Phase 3 & 4: Custom AI Tuning
+Once we have a solid dataset from Phase 2, we can:
+- Train/fine-tune specialized evaluator models for scoring and red-flag detection.
+- Deploy a specialized patient simulator model.
+- Implement human-in-the-loop audit workflows.
 
-You can deploy this backend to platforms like Render or Railway.
+### Potential Integrations
+- **Authentication:** Add role-based access (student vs. faculty) using Clerk, Auth0, or Firebase.
+- **Voice Services:** Integrate WebRTC or REST-based Speech-to-Text / Text-to-Speech for voice consultations.
+- **LMS:** Push scores and reports directly into Canvas or Moodle.
 
-Minimum env vars for a stronger hosted setup:
+---
 
+## Deployment Notes
+
+You can easily deploy this backend to platforms like Render, Railway, or Heroku. 
+
+For a production environment, ensure you set the following minimum environment variables:
 - `PORT`
-- `NODE_ENV`
+- `NODE_ENV` (set to `production`)
 - `ALLOWED_ORIGIN`
 - `RATE_LIMIT_WINDOW_MS`
 - `RATE_LIMIT_MAX_REQUESTS`
@@ -233,78 +230,10 @@ Minimum env vars for a stronger hosted setup:
 - `SUPABASE_SERVICE_ROLE_KEY`
 - `ADMIN_API_KEY`
 
-## Production Hardening Included
+---
 
-The backend now includes:
+## AI Model Considerations
 
-- request IDs through `x-request-id`
-- stricter input validation
-- basic rate limiting on write/admin endpoints
-- controlled CORS through `ALLOWED_ORIGIN`
-- no-store responses and safer security headers
-- admin endpoint protection with `ADMIN_API_KEY`
-- environment-aware error details
+While the current setup is optimized for **Google Gemini** (due to its strong multimodal ecosystem and managed API), the architecture allows for swapping models if required by security or enterprise constraints. 
 
-## Production Roadmap
-
-### Phase 1: Built Now
-
-- backend API with Supabase persistence
-- patient simulation with Gemini fallback handling
-- structured clinical analysis output
-- differential diagnoses
-- red-flag tracking
-- expected history-question tracking
-- recommended test suggestions
-- communication goals and observations
-- faculty analytics endpoints
-
-### Phase 2: Data Collection
-
-This part is not something code alone can finish. You need:
-
-- more clinical cases across specialties
-- faculty-reviewed transcripts
-- expert scoring labels
-- red-flag labels
-- communication quality labels
-
-### Phase 3: Model Tuning / Evaluation Model
-
-Once you have reviewed data, you can train or fine-tune an evaluator model for:
-
-- scoring
-- differential ranking
-- red-flag detection
-- communication feedback
-
-### Phase 4: Production AI Layer
-
-At this stage you can deploy:
-
-- a stronger patient simulator model
-- a specialized evaluator model
-- human review and audit workflow
-
-## Model Options
-
-You asked whether you can use Gemini or another secure and strong model. Yes.
-
-Good options:
-
-- Gemini
-  Strong multimodal ecosystem, good managed API option
-- OpenAI GPT models
-  Strong reasoning and structured output support
-- Azure OpenAI
-  Good enterprise/security posture for production environments
-- Anthropic Claude
-  Strong long-context analysis and safety-oriented behavior
-- Self-hosted open-weight models through secure infrastructure
-  Better control, but much more operational work
-
-Recommendation:
-
-- for hackathon to MVP: Gemini, OpenAI, or Azure OpenAI
-- for stricter enterprise deployment: Azure OpenAI or a well-governed private deployment
-- for custom training later: fine-tune the evaluator layer, not the full patient simulator first
+For a hackathon or MVP, Gemini is highly recommended. For strict enterprise deployments (e.g., HIPAA compliance), you may want to swap the API calls in `src/services/gemini.js` to target Azure OpenAI or a self-hosted model.
