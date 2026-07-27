@@ -1,7 +1,7 @@
 
 import re
 
-with open("scratch/cura.jsx", "r", encoding="utf-8") as f:
+with open("scratch/lavonsia.jsx", "r", encoding="utf-8") as f:
     jsx = f.read()
 
 # Hook up Start Practicing button
@@ -18,8 +18,8 @@ jsx = re.sub(r"(<input[^>]*?[^/])>", r"\1 />", jsx)
 landing_code = f"""import React from "react";
 import {{ useNavigate, Link }} from "react-router-dom";
 import {{ useAuth }} from "../context/AuthContext";
-import "../cura-global.css";
-import "../cura.css";
+import "../lavonsia-global.css";
+import "../lavonsia.css";
 
 export default function Landing() {{
   const {{ user }} = useAuth();

@@ -1,8 +1,8 @@
-# Cura AI — UX Review + Revised Design Spec
+# Lavonsia — UX Review + Revised Design Spec
 
 ## 1. Judging the original document
 
-**Motive:** clear and good. Cura AI is solving a real, well-documented problem — clinical simulation is proven to work (RCTs show virtual patient training performs comparably to mannequin-based training for reasoning/management tasks) but traditional simulation is expensive, low-throughput, and hard to access. An LLM-powered, browser-based virtual patient removes the scheduling/facility/actor cost that legacy platforms (Oxford Medical Simulation, i-Human, DxR) still carry. That's a legitimate wedge.
+**Motive:** clear and good. Lavonsia is solving a real, well-documented problem — clinical simulation is proven to work (RCTs show virtual patient training performs comparably to mannequin-based training for reasoning/management tasks) but traditional simulation is expensive, low-throughput, and hard to access. An LLM-powered, browser-based virtual patient removes the scheduling/facility/actor cost that legacy platforms (Oxford Medical Simulation, i-Human, DxR) still carry. That's a legitimate wedge.
 
 **What the document gets right:**
 - The core loop (pick case → interview → diagnose → get scored feedback → report) mirrors the flow used by every credible virtual-patient tool in this space.

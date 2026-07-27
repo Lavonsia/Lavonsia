@@ -74,7 +74,7 @@ export default function Pricing() {
             <h2 style={{ fontSize: '2.5rem', fontWeight: '800', textAlign: 'center', marginBottom: '60px' }}>Frequently Asked Questions</h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
               {[
-                { q: "Can I use Cura AI on my phone?", a: "Yes, our web application is fully responsive. You can practice clinical scenarios on any modern mobile device or tablet." },
+                { q: "Can I use Lavonsia on my phone?", a: "Yes, our web application is fully responsive. You can practice clinical scenarios on any modern mobile device or tablet." },
                 { q: "Who creates the clinical cases?", a: "All of our scenarios are designed and validated by a board-certified team of medical educators to ensure medical accuracy and strict adherence to clinical guidelines." },
                 { q: "Can medical schools purchase bulk licenses?", a: "Absolutely. We offer Enterprise plans for universities and residency programs which include administrative dashboards to monitor student progress. Contact us for custom pricing." }
               ].map((faq, i) => (

@@ -5,7 +5,7 @@
     "parcel": "^2.7.0"
   },
   "license": "ISC",
-  "name": "cura.ai",
+  "name": "LAVONSIA",
   "scripts": {
     "start": "parcel ./*.html ",
     "build": "parcel build ./*.html  --dist-dir ./build"

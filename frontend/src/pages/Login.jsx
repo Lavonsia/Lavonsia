@@ -46,7 +46,7 @@ export default function Login() {
         <div style={{ maxWidth: '480px' }}>
           <h2 style={{ fontSize: '2.5rem', fontWeight: '800', marginBottom: '24px', lineHeight: '1.2' }}>Master your clinical reasoning.</h2>
           <p style={{ fontSize: '1.1rem', color: 'rgba(255,255,255,0.8)', lineHeight: '1.6', marginBottom: '40px' }}>
-            Join thousands of medical professionals using Cura AI to practice diagnosis, patient communication, and critical thinking in a safe, hyper-realistic simulated environment.
+            Join thousands of medical professionals using Lavonsia to practice diagnosis, patient communication, and critical thinking in a safe, hyper-realistic simulated environment.
           </p>
           <div style={{ display: 'grid', gap: '24px' }}>
             <div style={{ display: 'flex', gap: '16px' }}>
@@ -66,7 +66,7 @@ export default function Login() {
           </div>
         </div>
         <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '30px', fontSize: '0.9rem', color: 'rgba(255,255,255,0.5)' }}>
-          &copy; {new Date().getFullYear()} Cura AI. Built for the future of medicine.
+          &copy; {new Date().getFullYear()} Lavonsia. Built for the future of medicine.
         </div>
       </div>
 

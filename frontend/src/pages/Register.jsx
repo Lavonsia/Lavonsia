@@ -73,7 +73,7 @@ export default function Register() {
           </div>
         </div>
         <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '30px', fontSize: '0.9rem', color: 'rgba(255,255,255,0.5)' }}>
-          &copy; {new Date().getFullYear()} Cura AI. Built for the future of medicine.
+          &copy; {new Date().getFullYear()} Lavonsia. Built for the future of medicine.
         </div>
       </div>
 

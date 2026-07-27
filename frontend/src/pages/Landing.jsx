@@ -1,8 +1,8 @@
 import React from "react";
 import { useNavigate, Link } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
-import "../cura-global.css";
-import "../cura.css";
+import "../lavonsia-global.css";
+import "../lavonsia.css";
 import Navbar from "../components/Navbar";
 
 export default function Landing() {
@@ -26,7 +26,7 @@ export default function Landing() {
       <div className="button10">
         <img className="icon3" alt="" src="/Icon2.svg" />
       </div>
-      <section className="curaai-web-app-ui-design2">
+      <section className="Lavonsia-web-app-ui-design2">
         <main className="body2">
           <div className="app3">
             <div className="container9">
@@ -358,7 +358,7 @@ export default function Landing() {
                   <div className="content2">
                     <div className="text2">
                       <div className="company2">
-                        <h2 className="curaai2">CURA.AI</h2>
+                        <h2 className="Lavonsia2">LAVONSIA</h2>
                       </div>
                       <div className="practice-medicine-with4">
                         Practice medicine with realistic AI patients

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Create Account - Cura AI</title>
+  <title>Create Account - Lavonsia</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +27,7 @@
         <circle cx="13.5" cy="14" r="1.5" fill="#6D28D9"/>
         <circle cx="18.5" cy="14" r="1.5" fill="#6D28D9"/>
       </svg>
-      <span>Cura AI</span>
+      <span>Lavonsia</span>
     </a>
   </nav>
 
@@ -128,14 +128,14 @@
           yearOfStudy: document.getElementById('year').value.trim() || undefined,
           specialization: document.getElementById('spec').value.trim() || undefined
         };
-        const data = await window.curaApi("/api/users/register", { 
+        const data = await window.lavonsiaApi("/api/users/register", { 
           method: "POST", 
           body: JSON.stringify(payload) 
         });
-        window.curaSaveUser(data.user);
+        window.lavonsiaSaveUser(data.user);
         window.location.href = '/dashboard.html';
       } catch (err) {
-        window.curaShowToast(err.message);
+        window.lavonsiaShowToast(err.message);
         btn.textContent = 'Create Account';
         btn.disabled = false;
       }

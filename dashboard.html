@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dashboard - Cura AI</title>
+  <title>Dashboard - Lavonsia</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +36,7 @@
         <circle cx="13.5" cy="14" r="1.5" fill="#6D28D9"/>
         <circle cx="18.5" cy="14" r="1.5" fill="#6D28D9"/>
       </svg>
-      <span>Cura AI</span>
+      <span>Lavonsia</span>
     </a>
     <div style="display: flex; gap: 10px">
       <a href="/#simulatorSection" class="btn btn-primary btn-sm">Simulation Lab</a>
@@ -85,7 +85,7 @@
   <script src="app.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', async () => {
-      const user = window.curaState.user;
+      const user = window.lavonsiaState.user;
       if (!user) {
         window.location.href = '/login.html';
         return;
@@ -98,13 +98,13 @@
       document.getElementById('profileMeta').textContent = `${user.role || 'User'} ${user.institution ? '· ' + user.institution : ''}`;
       
       document.getElementById('logoutBtn').addEventListener('click', () => {
-        window.curaSaveUser(null);
+        window.lavonsiaSaveUser(null);
         window.location.href = '/';
       });
 
       try {
         // Fetch progress
-        const pRes = await window.curaApi(`/api/users/${user.id}/progress`);
+        const pRes = await window.lavonsiaApi(`/api/users/${user.id}/progress`);
         const p = pRes.progress;
         
         document.getElementById('quickStats').innerHTML = `
@@ -116,7 +116,7 @@
 
         if (p.caseBreakdown?.length) {
           // Need cases to map names
-          const cRes = await window.curaApi('/api/cases');
+          const cRes = await window.lavonsiaApi('/api/cases');
           const caseLookup = {}; cRes.cases.forEach(c => { caseLookup[c.id] = c; });
           
           document.getElementById('progressContent').innerHTML = `
@@ -138,12 +138,12 @@
         }
 
         // Fetch history
-        const hRes = await window.curaApi(`/api/users/${user.id}/sessions`);
+        const hRes = await window.lavonsiaApi(`/api/users/${user.id}/sessions`);
         const sessions = hRes.sessions || [];
         
         if (sessions.length) {
           // ensure caseLookup exists
-          const cRes = await window.curaApi('/api/cases');
+          const cRes = await window.lavonsiaApi('/api/cases');
           const caseLookup = {}; cRes.cases.forEach(c => { caseLookup[c.id] = c; });
 
           document.getElementById('historyContent').innerHTML = sessions.map(s => {
@@ -164,7 +164,7 @@
           document.getElementById('historyContent').innerHTML = `<p class="text-muted">No session history found.</p>`;
         }
       } catch (err) {
-        window.curaShowToast("Failed to load dashboard data: " + err.message);
+        window.lavonsiaShowToast("Failed to load dashboard data: " + err.message);
       }
     });
   </script>

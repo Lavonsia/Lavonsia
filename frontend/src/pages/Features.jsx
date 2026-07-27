@@ -20,7 +20,7 @@ export default function Features() {
                 Next-generation clinical <span className="gradient-text">simulation</span>
               </h1>
               <p style={{ fontSize: '1.25rem', color: 'var(--muted)', lineHeight: '1.6' }}>
-                Cura AI provides an immersive, hyper-realistic environment designed to bridge the gap between textbook medical knowledge and real-world clinical application.
+                Lavonsia provides an immersive, hyper-realistic environment designed to bridge the gap between textbook medical knowledge and real-world clinical application.
               </p>
             </motion.div>
           </div>

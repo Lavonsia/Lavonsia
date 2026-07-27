@@ -1,7 +1,7 @@
-# CURA.AI - Complete Technical Project Documentation
+# LAVONSIA - Complete Technical Project Documentation
 
 ## 1. Project Overview
-**CURA.AI** is a comprehensive, web-based medical simulation platform designed to allow medical students and professionals to "Practice medicine with realistic AI patients." The application provides a risk-free environment for users to conduct patient interviews, review realistic medical reports, arrive at diagnoses, and receive instant, AI-driven clinical feedback.
+**LAVONSIA** is a comprehensive, web-based medical simulation platform designed to allow medical students and professionals to "Practice medicine with realistic AI patients." The application provides a risk-free environment for users to conduct patient interviews, review realistic medical reports, arrive at diagnoses, and receive instant, AI-driven clinical feedback.
 
 ## 2. Core Features
 *   **Safe Practice:** Users can learn and make clinical mistakes in a completely risk-free, simulated environment.
@@ -24,7 +24,7 @@
 
 ### Phase 1: Frontend Infrastructure & Routing
 We initialized the project using `Vite` with the React template to ensure ultra-fast hot module replacement during development.
-1. **Global Styling Setup:** We imported the Figma design tokens into `cura.css` and `index.css`. We structured common utilities like buttons (`.button13`, `.button18`) and layouts (`.column-22`) to maintain a strict visual identity with rounded corners, subtle glassmorphic backgrounds, and deep purple accent gradients (`var(--1)` to `var(--2)`).
+1. **Global Styling Setup:** We imported the Figma design tokens into `lavonsia.css` and `index.css`. We structured common utilities like buttons (`.button13`, `.button18`) and layouts (`.column-22`) to maintain a strict visual identity with rounded corners, subtle glassmorphic backgrounds, and deep purple accent gradients (`var(--1)` to `var(--2)`).
 2. **Routing Architecture:** In `App.jsx`, we implemented `react-router-dom` to route between the Landing page (`/`), Authentication pages (`/login`, `/signup`), the Dashboard (`/dashboard`), and the core Simulator (`/simulator`).
 3. **Responsive Navigation:** We built `Navbar.jsx` and `Footer.jsx` using modular components. The footer was dynamically structured to display application features perfectly aligned across all pages.
 
@@ -37,7 +37,7 @@ To manage user sessions and save simulated cases, we integrated Supabase.
    * **Critical Bug Fix:** We initially faced an infinite rendering loop in React because the guest user object was being recreated on every render. We solved this by wrapping the guest user instantiation in a `React.useMemo` hook, stabilizing the component tree.
 
 ### Phase 3: The AI Engine (Backend Services)
-The magic of CURA.AI relies on the seamless generation of patient personalities.
+The magic of LAVONSIA relies on the seamless generation of patient personalities.
 1. **Service Modularity:** In the backend `src/services/` directory, we built distinct modules for `ollama.js`, `gemini.js`, and prepared for `openai.js`.
 2. **System Prompt Engineering:** When a session starts, the backend passes a highly detailed system prompt to the LLM. The prompt instructs the AI to *roleplay* as a patient presenting with specific symptoms (e.g., crushing chest pain for a STEMI). It strictly enforces rules like "do not reveal your diagnosis" and "only answer what is asked."
 3. **Pre-Built Fallbacks:** Because generating a high-quality patient dynamically can take 10-15 seconds (which feels long during a demo), we hardcoded 10 incredibly detailed "Pre-Built" cases in `backend/src/data/cases.json`. When a user requests a cardiology demo, the backend instantly pulls a pre-built case (like "Alex Carter, 62, Inferior STEMI"), bypassing the LLM wait time.

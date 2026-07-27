@@ -374,8 +374,8 @@
   }
   
   // Expose api to global for standalone pages
-  window.curaApi = api;
-  window.curaSaveUser = saveUser;
-  window.curaShowToast = showToast;
-  window.curaState = state;
+  window.lavonsiaApi = api;
+  window.lavonsiaSaveUser = saveUser;
+  window.lavonsiaShowToast = showToast;
+  window.lavonsiaState = state;
 })();

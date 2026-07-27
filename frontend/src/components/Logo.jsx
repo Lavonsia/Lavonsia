@@ -54,7 +54,7 @@ export default function Logo({ size = 32, dark = false }) {
         WebkitTextFillColor: 'transparent',
         backgroundClip: 'text',
       }}>
-        CURA.AI
+        LAVONSIA
       </span>
     </Link>
   );

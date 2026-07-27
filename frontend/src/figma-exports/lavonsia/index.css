@@ -27,7 +27,7 @@
   width: 16px;
   position: relative;
 }
-.curaai-web-app-ui-design2 {
+.Lavonsia-web-app-ui-design2 {
   width: 1458px;
   height: 1737px;
   background-color: #fafcff;
@@ -1344,12 +1344,12 @@
   gap: 8px;
 }
 .company2,
-.curaai2 {
+.Lavonsia2 {
   width: 130px;
   display: flex;
   align-items: center;
 }
-.curaai2 {
+.Lavonsia2 {
   margin: 0;
   position: relative;
   font-size: inherit;
@@ -1879,7 +1879,7 @@
     font-size: 38px;
     line-height: 48px;
   }
-  .curaai2 {
+  .Lavonsia2 {
     font-size: 26px;
     line-height: 37px;
   }
@@ -1887,7 +1887,7 @@
 @media screen and (max-width: 750px) {
   .app3,
   .body2,
-  .curaai-web-app-ui-design2,
+  .Lavonsia-web-app-ui-design2,
   .desktop2 {
     height: auto;
   }
@@ -2060,7 +2060,7 @@
   .content2 {
     gap: 28px;
   }
-  .curaai2 {
+  .Lavonsia2 {
     font-size: 19px;
     line-height: 28px;
   }

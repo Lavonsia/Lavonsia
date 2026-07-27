@@ -16,7 +16,7 @@ export default function Footer() {
           <div className="content2">
             <div className="text2">
               <div className="company2">
-                <h2 className="curaai2">CURA.AI</h2>
+                <h2 className="Lavonsia2">LAVONSIA</h2>
               </div>
               <div className="practice-medicine-with4">
                 Practice medicine with realistic AI patients

@@ -30,13 +30,13 @@
   position: relative;
 }
 .body,
-.curaai-web-app-ui-design {
+.Lavonsia-web-app-ui-design {
   width: 1458px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
 }
-.curaai-web-app-ui-design {
+.Lavonsia-web-app-ui-design {
   height: 1737px;
   background-color: #fafcff;
   flex-shrink: 0;
@@ -1360,12 +1360,12 @@
   display: flex;
   align-items: center;
 }
-.curaai,
+.Lavonsia,
 .practice-medicine-with2 {
   position: relative;
   line-height: 145%;
 }
-.curaai {
+.Lavonsia {
   margin: 0;
   width: 130px;
   font-size: inherit;
@@ -1824,7 +1824,7 @@
     font-size: 38px;
     line-height: 48px;
   }
-  .curaai {
+  .Lavonsia {
     font-size: 26px;
     line-height: 37px;
   }
@@ -1832,7 +1832,7 @@
 @media screen and (max-width: 750px) {
   .app,
   .body,
-  .curaai-web-app-ui-design,
+  .Lavonsia-web-app-ui-design,
   .desktop {
     height: auto;
   }
@@ -2005,7 +2005,7 @@
   .content {
     gap: 28px;
   }
-  .curaai {
+  .Lavonsia {
     font-size: 19px;
     line-height: 28px;
   }
