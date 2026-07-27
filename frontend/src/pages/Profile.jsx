@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import Sidebar from '../components/Sidebar';
 import { useAuth } from '../context/AuthContext';
 import { api } from '../utils/api';
+import pfp from '../assets/lavonsia.jpg';
 
 const SPECIALTIES = [
   'General Medicine', 'Cardiology', 'Neurology', 'Respiratory Medicine',
@@ -61,11 +62,9 @@ export default function Profile() {
           <div style={{ display: 'flex', alignItems: 'center', gap: '24px', marginBottom: '40px' }}>
             <div style={{ 
               width: '80px', height: '80px', borderRadius: '20px', 
-              background: `linear-gradient(135deg, ${user.avatarColor || '#7C3AED'}, ${user.avatarColor || '#7C3AED'}dd)`, 
-              color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', 
-              fontSize: '2rem', fontWeight: '800', flexShrink: 0 
+              overflow: 'hidden', flexShrink: 0 
             }}>
-              {user.name.charAt(0).toUpperCase()}
+              <img src={pfp} alt="Profile" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
             </div>
             <div>
               <h1 style={{ fontSize: '1.8rem', fontWeight: '800', margin: '0 0 4px' }}>{user.name}</h1>

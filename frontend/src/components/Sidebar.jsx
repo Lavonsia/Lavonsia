@@ -2,6 +2,7 @@ import React from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import Logo from './Logo';
 import { useAuth } from '../context/AuthContext';
+import pfp from '../assets/lavonsia.jpg';
 
 export default function Sidebar() {
   const { user, saveUser } = useAuth();
@@ -50,8 +51,8 @@ export default function Sidebar() {
 
       <div className="sidebar-footer">
         <div className="sidebar-profile">
-          <div className="profile-avatar-small" style={{ background: user.avatarColor || 'var(--primary)' }}>
-            {user.name.charAt(0).toUpperCase()}
+          <div className="profile-avatar-small" style={{ overflow: 'hidden' }}>
+            <img src={pfp} alt="Profile" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
           </div>
           <div className="profile-info">
             <strong>{user.name}</strong>

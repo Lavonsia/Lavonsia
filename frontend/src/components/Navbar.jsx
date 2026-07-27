@@ -2,6 +2,7 @@ import React from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import Logo from './Logo';
 import { useAuth } from '../context/AuthContext';
+import pfp from '../assets/lavonsia.jpg';
 
 export default function Navbar({ simple = false }) {
   const { user, saveUser } = useAuth();
@@ -45,8 +46,8 @@ export default function Navbar({ simple = false }) {
               {user ? (
                 <>
                   <Link to="/dashboard" className="btn btn-primary btn-sm" style={{borderRadius:'10px'}}>Dashboard</Link>
-                  <Link to="/profile" className="user-avatar" style={{background: user.avatarColor || '#7C3AED', width:'38px', height:'38px', fontSize:'.8rem', display:'flex', alignItems:'center', justifyContent:'center', color:'#fff', fontWeight:700, borderRadius:'50%', textDecoration:'none'}}>
-                    {user.name.substring(0,2).toUpperCase()}
+                  <Link to="/profile" className="user-avatar" style={{width:'38px', height:'38px', overflow:'hidden', display:'block', borderRadius:'50%', textDecoration:'none'}}>
+                    <img src={pfp} alt="Profile" style={{width: '100%', height: '100%', objectFit: 'cover'}} />
                   </Link>
                 </>
               ) : (

@@ -3,6 +3,7 @@ import { Link, useNavigate, useLocation } from 'react-router-dom';
 import Sidebar from '../components/Sidebar';
 import { useAuth } from '../context/AuthContext';
 import { api } from '../utils/api';
+import pfp from '../assets/lavonsia.jpg';
 
 export default function Dashboard() {
   const { user } = useAuth();
@@ -59,8 +60,8 @@ export default function Dashboard() {
         <div className="dashboard-container" style={{ maxWidth: '1200px', margin: '0 auto', width: '100%', display: 'grid', gap: '30px', gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))' }}>
           <aside className="dash-sidebar" style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
             <div className="user-profile-card" style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: '20px', padding: '30px', textAlign: 'center' }}>
-              <div className="profile-avatar" style={{ width: '80px', height: '80px', borderRadius: '20px', background: user.avatarColor || 'var(--primary)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '2rem', fontWeight: '700', margin: '0 auto 16px' }}>
-              {user.name.charAt(0).toUpperCase()}
+              <div className="profile-avatar" style={{ width: '80px', height: '80px', borderRadius: '20px', overflow: 'hidden', margin: '0 auto 16px' }}>
+                <img src={pfp} alt="Profile" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
             </div>
             <div className="profile-name" style={{ fontSize: '1.2rem', fontWeight: '700', marginBottom: '4px' }}>{user.name}</div>
             <div className="profile-meta" style={{ color: 'var(--muted)', fontSize: '0.9rem', marginBottom: '20px' }}>
