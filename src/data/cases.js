@@ -381,7 +381,8 @@ const caseStudies = [
 ];
 
 const moreCases = require('./more-cases.json');
-caseStudies.push(...moreCases);
+const newCases = require('./new-cases.json');
+caseStudies.push(...moreCases, ...newCases);
 
 module.exports = {
   caseStudies

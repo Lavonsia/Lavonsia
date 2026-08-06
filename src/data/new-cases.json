@@ -1,0 +1,651 @@
+[
+  {
+    "id": "case-16",
+    "name": "Sarah Jenkins",
+    "age": 28,
+    "role": "Marketing Assistant",
+    "complaint": "Heart racing, chest tightness, and feeling of impending doom",
+    "specialty": "Psychiatry",
+    "complexity": "Moderate",
+    "urgency": "Urgent to rule out cardiac, then Routine",
+    "personality": "Very anxious, breathing rapidly, frightened",
+    "summary": "Young adult female presenting to ER with an acute panic attack, convinced she is having a heart attack.",
+    "vitals": "Temp 36.8 C, HR 125, RR 26, BP 135/85, SpO2 99%",
+    "history": "Recent promotion at work, lots of stress, drinks 4 coffees a day",
+    "keyFacts": [
+      { "label": "Onset", "value": "Sudden, 30 minutes ago while at a café" },
+      { "label": "Associated symptoms", "value": "Tingling in fingers, dizziness, sweating" },
+      { "label": "Risk factors", "value": "High caffeine intake, acute stress" },
+      { "label": "Hidden clue", "value": "Pain is not exertional and no cardiac risk factors" }
+    ],
+    "expectedDiagnosis": [
+      "panic attack",
+      "acute anxiety",
+      "panic disorder"
+    ],
+    "differentialDiagnoses": [
+      "Myocardial infarction",
+      "Pulmonary embolism",
+      "Hyperthyroidism"
+    ],
+    "redFlags": [
+      "Tachycardia",
+      "Tachypnea",
+      "Chest tightness"
+    ],
+    "expectedQuestions": [
+      "What were you doing when it started?",
+      "Have you ever had anything like this before?",
+      "Do your fingers feel tingly?",
+      "How much caffeine have you had today?"
+    ],
+    "recommendedTests": [
+      "ECG (electrocardiogram) to rule out cardiac",
+      "Basic metabolic panel",
+      "TSH (thyroid function)"
+    ],
+    "communicationGoals": [
+      "Calm the patient down with reassurance",
+      "Rule out life-threatening causes without inducing more panic"
+    ],
+    "keywords": [
+      "heart",
+      "chest",
+      "breathe",
+      "die",
+      "scared",
+      "tingling",
+      "coffee"
+    ],
+    "hints": [
+      "Ask about caffeine or drug use.",
+      "Ask if her hands or around her mouth feels tingly (hyperventilation)."
+    ],
+    "scriptedAnswers": [
+      { "match": ["start", "when", "doing", "happen"], "answer": "I was just drinking coffee with a friend and suddenly I couldn't breathe. My heart started pounding." },
+      { "match": ["before", "past", "history"], "answer": "Never! I've been stressed at work lately, but I've never felt like I was dying before." },
+      { "match": ["tingling", "numb", "fingers"], "answer": "Yes! My fingertips are tingling and my lips feel numb. What's happening to me?" },
+      { "match": ["coffee", "caffeine", "drink"], "answer": "I've had about four large iced coffees today because I have a big deadline." },
+      { "match": ["chest", "pain", "tight"], "answer": "My chest is so tight, it feels like I can't get a full breath in." },
+      { "match": ["stress", "work", "life"], "answer": "I got promoted last month and I've been working 60 hour weeks. It's been a lot." },
+      { "match": ["drug", "recreational", "smoke"], "answer": "No, I don't do any drugs at all. Just a lot of caffeine." }
+    ],
+    "fallbackResponses": [
+      "Please tell me I'm not having a heart attack.",
+      "I feel like I'm going to pass out.",
+      "My heart is just beating so fast."
+    ],
+    "evaluationFocus": [
+      "Rule out acute coronary syndrome in a young patient",
+      "Identify signs of hyperventilation"
+    ]
+  },
+  {
+    "id": "case-17",
+    "name": "Marcus Johnson",
+    "age": 52,
+    "role": "Plumber",
+    "complaint": "Red, swollen, and very painful right lower leg",
+    "specialty": "Dermatology",
+    "complexity": "Low",
+    "urgency": "Urgent",
+    "personality": "Stoic but clearly uncomfortable, wincing",
+    "summary": "Middle-aged man presenting with rapidly spreading cellulitis of the right lower extremity.",
+    "vitals": "Temp 38.5 C, HR 98, RR 18, BP 140/90, SpO2 97%",
+    "history": "Type 2 Diabetes (poorly controlled), athlete's foot",
+    "keyFacts": [
+      { "label": "Onset", "value": "Started as a small red spot 2 days ago, spread quickly" },
+      { "label": "Associated symptoms", "value": "Fever, chills, warmth over the area" },
+      { "label": "Risk factors", "value": "Diabetes, untreated tinea pedis (entry point)" },
+      { "label": "Hidden clue", "value": "Fissures between the toes from athlete's foot" }
+    ],
+    "expectedDiagnosis": [
+      "cellulitis",
+      "bacterial skin infection",
+      "erysipelas"
+    ],
+    "differentialDiagnoses": [
+      "Deep vein thrombosis (DVT)",
+      "Stasis dermatitis",
+      "Necrotizing fasciitis"
+    ],
+    "redFlags": [
+      "Systemic fever (38.5 C)",
+      "Rapidly spreading erythema",
+      "Poorly controlled diabetes"
+    ],
+    "expectedQuestions": [
+      "When did the redness start?",
+      "Do you have any cuts or sores on your foot?",
+      "Do you have diabetes?",
+      "Have you had fever or chills?"
+    ],
+    "recommendedTests": [
+      "Complete blood count (CBC)",
+      "Blood cultures",
+      "Ultrasound of leg to rule out DVT"
+    ],
+    "communicationGoals": [
+      "Explain the need for IV antibiotics",
+      "Educate on diabetic foot care"
+    ],
+    "keywords": [
+      "red",
+      "leg",
+      "swell",
+      "hot",
+      "cut",
+      "fever",
+      "diabetes",
+      "foot"
+    ],
+    "hints": [
+      "Ask about potential entry points for infection, like cuts or athlete's foot.",
+      "Inquire about his diabetes management."
+    ],
+    "scriptedAnswers": [
+      { "match": ["start", "when", "first"], "answer": "I noticed a small red patch on my shin two days ago, but now it's my whole lower leg." },
+      { "match": ["cut", "scrape", "sore", "toe"], "answer": "I don't recall a cut, but the skin between my toes has been peeling and itchy for weeks." },
+      { "match": ["fever", "chills", "sweat"], "answer": "Yeah, I woke up freezing last night with the shivers, and I've felt hot all day today." },
+      { "match": ["feel", "pain", "touch"], "answer": "It feels tight, hot, and it really hurts if anything brushes against it." },
+      { "match": ["diabetes", "sugar", "control"], "answer": "I have diabetes, but honestly I haven't checked my sugars much lately. I forget to take my pills." },
+      { "match": ["swell", "size", "bigger"], "answer": "My right leg is definitely twice the size of my left one right now." },
+      { "match": ["dvt", "clot", "travel"], "answer": "I haven't traveled anywhere, just been working my plumbing routes in town." }
+    ],
+    "fallbackResponses": [
+      "I just want to get this treated so I can go back to work.",
+      "Do you think I need to stay in the hospital?",
+      "My leg is just throbbing."
+    ],
+    "evaluationFocus": [
+      "Differentiate cellulitis from DVT",
+      "Identify the port of entry (tinea pedis)"
+    ]
+  },
+  {
+    "id": "case-18",
+    "name": "Emily Chen",
+    "age": 24,
+    "role": "Graduate Student",
+    "complaint": "Severe abdominal cramps and bloody diarrhea",
+    "specialty": "Gastroenterology",
+    "complexity": "Moderate",
+    "urgency": "Urgent",
+    "personality": "Exhausted, pale, and frustrated",
+    "summary": "Young adult with an acute flare of undiagnosed Inflammatory Bowel Disease (likely Ulcerative Colitis).",
+    "vitals": "Temp 37.9 C, HR 110, RR 18, BP 100/60, SpO2 98%",
+    "history": "Intermittent diarrhea for 6 months, no prior diagnosis",
+    "keyFacts": [
+      { "label": "Onset", "value": "Current severe flare started 4 days ago" },
+      { "label": "Associated symptoms", "value": "Weight loss (10 lbs), tenesmus, joint pain" },
+      { "label": "Risk factors", "value": "Family history of autoimmune disease" },
+      { "label": "Hidden clue", "value": "Waking up at night to have bowel movements" }
+    ],
+    "expectedDiagnosis": [
+      "inflammatory bowel disease",
+      "ulcerative colitis",
+      "crohn's disease",
+      "ibd"
+    ],
+    "differentialDiagnoses": [
+      "Infectious colitis (C. diff, Salmonella)",
+      "Irritable Bowel Syndrome (IBS)",
+      "Celiac disease"
+    ],
+    "redFlags": [
+      "Bloody diarrhea",
+      "Nocturnal bowel movements",
+      "Unintended weight loss",
+      "Tachycardia"
+    ],
+    "expectedQuestions": [
+      "How many times a day are you going to the bathroom?",
+      "Is there blood in your stool?",
+      "Are you waking up at night to go?",
+      "Have you lost any weight?"
+    ],
+    "recommendedTests": [
+      "Stool culture and C. diff toxin",
+      "Fecal calprotectin",
+      "Colonoscopy with biopsy"
+    ],
+    "communicationGoals": [
+      "Address dehydration",
+      "Explain the need for a specialist referral"
+    ],
+    "keywords": [
+      "diarrhea",
+      "blood",
+      "cramp",
+      "weight",
+      "night",
+      "joint",
+      "food"
+    ],
+    "hints": [
+      "Ask if the diarrhea wakes her up at night (key differentiator from IBS).",
+      "Ask about extraintestinal manifestations like joint pain."
+    ],
+    "scriptedAnswers": [
+      { "match": ["often", "how many", "frequency"], "answer": "I'm running to the bathroom 8 to 10 times a day right now." },
+      { "match": ["blood", "color", "red"], "answer": "Yes, there is bright red blood and mucus mixed in every time I go." },
+      { "match": ["night", "sleep", "wake"], "answer": "I can't even sleep through the night. I wake up 2 or 3 times having to rush to the toilet." },
+      { "match": ["weight", "lose", "pound"], "answer": "I've lost about 10 pounds in the last two months without even trying." },
+      { "match": ["joint", "knee", "ache"], "answer": "Actually yes, my knees and ankles have been really achy lately, I thought it was from walking on campus." },
+      { "match": ["eat", "food", "diet"], "answer": "I barely eat because every time I do, the stomach cramps start immediately." },
+      { "match": ["travel", "country", "trip"], "answer": "No, I haven't left the state in over a year." }
+    ],
+    "fallbackResponses": [
+      "I'm so tired of feeling sick all the time.",
+      "I just want to be able to eat a normal meal.",
+      "The cramping is worse right before I have to go."
+    ],
+    "evaluationFocus": [
+      "Recognize red flags that distinguish IBD from IBS",
+      "Assess degree of dehydration and anemia"
+    ]
+  },
+  {
+    "id": "case-19",
+    "name": "Jessica Albright",
+    "age": 31,
+    "role": "Accountant",
+    "complaint": "Sharp, stabbing pain in lower left abdomen and vaginal spotting",
+    "specialty": "Obstetrics/Gynecology",
+    "complexity": "High",
+    "urgency": "Emergency",
+    "personality": "In severe pain, guarding her abdomen, frightened",
+    "summary": "A female of reproductive age presenting with a ruptured ectopic pregnancy.",
+    "vitals": "Temp 37.0 C, HR 122, RR 22, BP 90/55, SpO2 98%",
+    "history": "History of Pelvic Inflammatory Disease (PID) in her 20s",
+    "keyFacts": [
+      { "label": "Onset", "value": "Sudden, 2 hours ago" },
+      { "label": "Associated symptoms", "value": "Dizziness, lightheadedness, right shoulder pain" },
+      { "label": "Risk factors", "value": "Previous PID, sexually active" },
+      { "label": "Hidden clue", "value": "Right shoulder pain (referred pain from diaphragmatic irritation due to hemoperitoneum)" }
+    ],
+    "expectedDiagnosis": [
+      "ectopic pregnancy",
+      "ruptured ectopic pregnancy",
+      "tubal pregnancy"
+    ],
+    "differentialDiagnoses": [
+      "Ruptured ovarian cyst",
+      "Ovarian torsion",
+      "Appendicitis"
+    ],
+    "redFlags": [
+      "Hypotension and tachycardia (shock)",
+      "Shoulder tip pain",
+      "Severe unilateral pelvic pain"
+    ],
+    "expectedQuestions": [
+      "When was your last menstrual period?",
+      "Are you sexually active?",
+      "Do you feel dizzy or lightheaded?",
+      "Do you have pain anywhere else, like your shoulder?"
+    ],
+    "recommendedTests": [
+      "Urine pregnancy test (STAT)",
+      "Transvaginal ultrasound",
+      "Complete blood count (CBC)"
+    ],
+    "communicationGoals": [
+      "Prepare patient for emergency surgery",
+      "Communicate urgency clearly but empathetically"
+    ],
+    "keywords": [
+      "pain",
+      "period",
+      "bleed",
+      "spot",
+      "dizzy",
+      "shoulder",
+      "pregnant"
+    ],
+    "hints": [
+      "In any female of childbearing age with abdominal pain, you must ask about their last period.",
+      "Ask if the pain radiates to her shoulder."
+    ],
+    "scriptedAnswers": [
+      { "match": ["period", "menstrual", "lmp", "last"], "answer": "My last period was about 6 or 7 weeks ago, but I usually have irregular cycles." },
+      { "match": ["pregnant", "test", "baby"], "answer": "I haven't taken a pregnancy test. I didn't think I could be pregnant." },
+      { "match": ["dizzy", "lightheaded", "faint", "stand"], "answer": "Yes, whenever I try to sit up or stand, the room spins and I feel like I'm going to pass out." },
+      { "match": ["shoulder", "radiate", "move"], "answer": "Weirdly, yes! My right shoulder tip is killing me, I have no idea why." },
+      { "match": ["bleed", "spotting", "blood"], "answer": "I noticed some light brown spotting in my underwear this morning, but no heavy bleeding." },
+      { "match": ["sex", "active", "partner"], "answer": "Yes, I am sexually active with my husband. We haven't been using protection." },
+      { "match": ["history", "std", "infection"], "answer": "I had chlamydia in my early twenties that turned into a pelvic infection, but it was treated." }
+    ],
+    "fallbackResponses": [
+      "It hurts so much, please help me.",
+      "Why am I so dizzy?",
+      "I feel like something burst inside me."
+    ],
+    "evaluationFocus": [
+      "Identify signs of hypovolemic shock",
+      "Recognize shoulder pain as a sign of intraperitoneal bleeding"
+    ]
+  },
+  {
+    "id": "case-20",
+    "name": "Liam Murphy (Patient), Sarah (Mother)",
+    "age": 3,
+    "role": "Toddler",
+    "complaint": "Barking cough and loud breathing noises",
+    "specialty": "Pediatrics",
+    "complexity": "Low",
+    "urgency": "Urgent",
+    "personality": "Child is crying/stridorous, Mother is extremely worried",
+    "summary": "Toddler presenting with classic croup (laryngotracheobronchitis) characterized by stridor and a barking cough.",
+    "vitals": "Temp 38.1 C, HR 135, RR 30, BP 95/60, SpO2 95% on room air",
+    "history": "Healthy child, fully immunized",
+    "keyFacts": [
+      { "label": "Onset", "value": "Cold symptoms for 2 days, woke up tonight with the cough" },
+      { "label": "Associated symptoms", "value": "Hoarse voice, low-grade fever, inspiratory stridor" },
+      { "label": "Risk factors", "value": "Age, recent viral upper respiratory infection" },
+      { "label": "Hidden clue", "value": "Symptoms worsened drastically in the middle of the night" }
+    ],
+    "expectedDiagnosis": [
+      "croup",
+      "laryngotracheobronchitis",
+      "viral croup"
+    ],
+    "differentialDiagnoses": [
+      "Epiglottitis",
+      "Foreign body aspiration",
+      "Bacterial tracheitis"
+    ],
+    "redFlags": [
+      "Stridor at rest",
+      "Increased work of breathing",
+      "Restlessness"
+    ],
+    "expectedQuestions": [
+      "What does the cough sound like?",
+      "Is he making a noise when he breathes in?",
+      "Did this start suddenly or gradually?",
+      "Is he drooling or struggling to swallow?"
+    ],
+    "recommendedTests": [
+      "Clinical diagnosis primarily",
+      "Neck X-ray (steeple sign) only if diagnosis unclear"
+    ],
+    "communicationGoals": [
+      "Reassure the parent to help calm the child (crying worsens stridor)",
+      "Explain the use of oral steroids"
+    ],
+    "keywords": [
+      "cough",
+      "sound",
+      "breathe",
+      "drool",
+      "fever",
+      "night",
+      "choke"
+    ],
+    "hints": [
+      "Ask the mother to describe the sound of the cough.",
+      "Check for signs of epiglottitis (drooling, tripod position)."
+    ],
+    "scriptedAnswers": [
+      { "match": ["sound", "cough", "like"], "answer": "(Mother) It sounds exactly like a seal barking. It's horrible." },
+      { "match": ["breathe", "noise", "in"], "answer": "(Mother) Yes, when he breathes in, he makes this high-pitched squeaking noise, especially when he cries." },
+      { "match": ["drool", "swallow", "spit"], "answer": "(Mother) No, he's not drooling, and he was able to drink some apple juice earlier." },
+      { "match": ["night", "when", "worse"], "answer": "(Mother) He just had a runny nose yesterday, but he woke up at 2 AM tonight making these scary noises." },
+      { "match": ["choke", "swallow", "toy"], "answer": "(Mother) No, he was asleep in his crib, he didn't choke on anything." },
+      { "match": ["fever", "temp", "hot"], "answer": "(Mother) He felt a little warm yesterday, maybe 38 degrees, but nothing crazy." },
+      { "match": ["vaccine", "immunize", "shot"], "answer": "(Mother) Yes, he is completely up to date on all his shots." }
+    ],
+    "fallbackResponses": [
+      "(Mother) Should we give him an inhaler?",
+      "(Mother) He gets worse when he gets upset.",
+      "(Child) *Coughs loudly, sounding like a bark*"
+    ],
+    "evaluationFocus": [
+      "Distinguish croup from epiglottitis (absence of drooling)",
+      "Recognize inspiratory stridor"
+    ]
+  },
+  {
+    "id": "case-21",
+    "name": "Kwame Osei",
+    "age": 45,
+    "role": "Aid Worker",
+    "complaint": "High fever, confusion, and extreme fatigue after returning from Uganda",
+    "specialty": "Infectious Disease",
+    "complexity": "High",
+    "urgency": "Emergency",
+    "personality": "Lethargic, confused, answering slowly",
+    "summary": "Patient presenting with severe falciparum malaria complicated by sepsis after travel to an endemic area.",
+    "vitals": "Temp 39.8 C, HR 130, RR 24, BP 85/50, SpO2 94%",
+    "history": "Returned from Uganda 10 days ago, did not take prophylaxis",
+    "keyFacts": [
+      { "label": "Onset", "value": "Fevers started 4 days ago, confusion started today" },
+      { "label": "Associated symptoms", "value": "Rigors, profuse sweating, jaundice, dark urine" },
+      { "label": "Risk factors", "value": "Recent travel to sub-Saharan Africa, lack of antimalarials" },
+      { "label": "Hidden clue", "value": "Patient's wife mentions his eyes look yellow (jaundice)" }
+    ],
+    "expectedDiagnosis": [
+      "severe malaria",
+      "falciparum malaria",
+      "sepsis"
+    ],
+    "differentialDiagnoses": [
+      "Typhoid fever",
+      "Dengue fever",
+      "Bacterial sepsis"
+    ],
+    "redFlags": [
+      "Hypotension",
+      "Altered mental status",
+      "High persistent fever",
+      "Jaundice"
+    ],
+    "expectedQuestions": [
+      "Where have you traveled recently?",
+      "Did you take malaria prevention pills?",
+      "Have you noticed any change in your urine color?",
+      "Do you have a stiff neck?"
+    ],
+    "recommendedTests": [
+      "Thick and thin blood smears for malaria parasites",
+      "Complete blood count, Liver function tests",
+      "Blood cultures"
+    ],
+    "communicationGoals": [
+      "Quickly identify travel history",
+      "Initiate aggressive fluid resuscitation and IV antimalarials"
+    ],
+    "keywords": [
+      "travel",
+      "africa",
+      "pill",
+      "fever",
+      "urine",
+      "confused",
+      "yellow"
+    ],
+    "hints": [
+      "Travel history is critical here. Ask where he has been.",
+      "Ask about malaria prophylaxis compliance."
+    ],
+    "scriptedAnswers": [
+      { "match": ["travel", "country", "where"], "answer": "I... I just got back from Uganda... about a week and a half ago." },
+      { "match": ["pill", "medicine", "malaria", "prevent"], "answer": "No... I forgot to take the pills... I go there all the time..." },
+      { "match": ["fever", "sweat", "chill", "shake"], "answer": "So cold... then so hot. I can't stop shaking. It's been days." },
+      { "match": ["urine", "pee", "color"], "answer": "It looks like... Coca-Cola. Very dark." },
+      { "match": ["yellow", "eyes", "skin"], "answer": "My wife said... my eyes look yellow today. I feel so weak." },
+      { "match": ["headache", "stiff", "neck"], "answer": "My head hurts, but I can move my neck fine." },
+      { "match": ["bite", "mosquito", "bug"], "answer": "Lots of mosquitos... everywhere. I got bitten a lot." }
+    ],
+    "fallbackResponses": [
+      "I feel like I'm burning up.",
+      "I'm so tired, I can't keep my eyes open.",
+      "Just let me sleep..."
+    ],
+    "evaluationFocus": [
+      "Elicit crucial travel history",
+      "Recognize signs of severe/complicated malaria (cerebral malaria, hemoglobinuria)"
+    ]
+  },
+  {
+    "id": "case-22",
+    "name": "Maya Patel",
+    "age": 27,
+    "role": "Lawyer",
+    "complaint": "Joint pain, fatigue, and a rash on the face",
+    "specialty": "Rheumatology",
+    "complexity": "Moderate",
+    "urgency": "Routine but needs thorough workup",
+    "personality": "Articulate, frustrated by lack of answers",
+    "summary": "Young woman presenting with classic systemic lupus erythematosus (SLE) features, including a malar rash and polyarthritis.",
+    "vitals": "Temp 37.4 C, HR 82, RR 14, BP 120/78, SpO2 99%",
+    "history": "Recurrent mouth ulcers, previously told she had 'viral infections'",
+    "keyFacts": [
+      { "label": "Onset", "value": "Gradual worsening over 3 months" },
+      { "label": "Associated symptoms", "value": "Sun sensitivity, hair loss, pleuritic chest pain" },
+      { "label": "Risk factors", "value": "Female of reproductive age" },
+      { "label": "Hidden clue", "value": "Rash worsens significantly after being in the sun" }
+    ],
+    "expectedDiagnosis": [
+      "systemic lupus erythematosus",
+      "lupus",
+      "sle"
+    ],
+    "differentialDiagnoses": [
+      "Rheumatoid arthritis",
+      "Rosacea",
+      "Dermatomyositis"
+    ],
+    "redFlags": [
+      "Chest pain on inspiration (pleuritis)",
+      "Signs of kidney involvement (if asked about foamy urine)"
+    ],
+    "expectedQuestions": [
+      "Does the rash get worse in the sun?",
+      "Have you noticed any hair loss?",
+      "Do you get sores in your mouth?",
+      "Does it hurt to take a deep breath?"
+    ],
+    "recommendedTests": [
+      "ANA (Antinuclear Antibody) test",
+      "Anti-dsDNA and Anti-Sm antibodies",
+      "Urinalysis (to check for lupus nephritis)"
+    ],
+    "communicationGoals": [
+      "Validate her symptoms",
+      "Explain the autoimmune nature of the suspected diagnosis"
+    ],
+    "keywords": [
+      "rash",
+      "sun",
+      "hair",
+      "mouth",
+      "sore",
+      "joint",
+      "breath"
+    ],
+    "hints": [
+      "Ask about photosensitivity of the rash.",
+      "Ask about other systemic symptoms like hair loss and oral ulcers."
+    ],
+    "scriptedAnswers": [
+      { "match": ["rash", "sun", "worse", "face"], "answer": "Yes, if I spend even an hour in the sun, this red rash across my cheeks and nose flares up terribly." },
+      { "match": ["hair", "lose", "fall"], "answer": "Actually, yes. I've been pulling out clumps of hair in the shower lately. I thought it was just stress." },
+      { "match": ["mouth", "ulcer", "sore"], "answer": "I get these painless ulcers on the roof of my mouth pretty frequently." },
+      { "match": ["joint", "pain", "stiff"], "answer": "My hands and wrists ache constantly, especially in the morning. They feel stiff." },
+      { "match": ["breath", "chest", "pain", "deep"], "answer": "Sometimes when I take a really deep breath, I get a sharp pain in the side of my chest." },
+      { "match": ["urine", "pee", "bubble", "foam"], "answer": "Now that you mention it, my pee has looked kind of frothy or foamy lately." },
+      { "match": ["fatigue", "tired", "energy"], "answer": "I am exhausted. I sleep 9 hours and wake up feeling like I ran a marathon." }
+    ],
+    "fallbackResponses": [
+      "I just want to know what's wrong with me.",
+      "Different doctors keep telling me it's just stress.",
+      "The joint pain makes it hard to type at work."
+    ],
+    "evaluationFocus": [
+      "Identify multi-system involvement typical of SLE",
+      "Screen for lupus nephritis (foamy urine)"
+    ]
+  },
+  {
+    "id": "case-23",
+    "name": "Arthur Pendelton",
+    "age": 68,
+    "role": "Retired Banker",
+    "complaint": "Sudden, painless loss of vision in one eye",
+    "specialty": "Ophthalmology",
+    "complexity": "Moderate",
+    "urgency": "Emergency",
+    "personality": "Anxious, trying to stay calm but terrified of going blind",
+    "summary": "Elderly patient presenting with sudden, painless monocular vision loss due to Central Retinal Artery Occlusion (CRAO).",
+    "vitals": "Temp 36.5 C, HR 88, RR 16, BP 165/95, SpO2 97%",
+    "history": "Hypertension, high cholesterol, previous TIA (mini-stroke)",
+    "keyFacts": [
+      { "label": "Onset", "value": "Sudden, 45 minutes ago" },
+      { "label": "Associated symptoms", "value": "None. Completely painless." },
+      { "label": "Risk factors", "value": "Cardiovascular disease" },
+      { "label": "Hidden clue", "value": "Patient describes it as a 'curtain coming down' but it stayed down, unlike a TIA." }
+    ],
+    "expectedDiagnosis": [
+      "central retinal artery occlusion",
+      "crao",
+      "retinal artery occlusion"
+    ],
+    "differentialDiagnoses": [
+      "Amaurosis fugax",
+      "Retinal detachment",
+      "Giant cell arteritis"
+    ],
+    "redFlags": [
+      "Sudden profound vision loss",
+      "History of vascular disease"
+    ],
+    "expectedQuestions": [
+      "Is there any pain in the eye?",
+      "Did the vision loss happen suddenly or gradually?",
+      "Do you have jaw pain when chewing or scalp tenderness?",
+      "Have you ever had this happen temporarily before?"
+    ],
+    "recommendedTests": [
+      "Dilated fundus exam (looking for cherry-red spot)",
+      "Carotid ultrasound",
+      "Echocardiogram"
+    ],
+    "communicationGoals": [
+      "Act with extreme urgency (stroke of the eye)",
+      "Explain the poor prognosis gently but clearly"
+    ],
+    "keywords": [
+      "pain",
+      "sudden",
+      "curtain",
+      "jaw",
+      "scalp",
+      "stroke",
+      "black"
+    ],
+    "hints": [
+      "Rule out Giant Cell Arteritis by asking about jaw claudication or temporal headaches.",
+      "Confirm if it is completely painless."
+    ],
+    "scriptedAnswers": [
+      { "match": ["pain", "hurt", "ache"], "answer": "No pain whatsoever. That's what's so strange. My eye feels totally normal, I just can't see out of it." },
+      { "match": ["sudden", "fast", "happen", "curtain"], "answer": "It was like a black curtain just dropped over my right eye. One second I was reading, the next, pitch black." },
+      { "match": ["jaw", "chew", "scalp", "headache"], "answer": "No, my jaw feels fine and I haven't had any headaches or tenderness on my head." },
+      { "match": ["before", "past", "temporary"], "answer": "A year ago my vision went blurry for 5 minutes and came back. The doctor called it a mini-stroke. But this time it hasn't come back." },
+      { "match": ["vision", "see", "light"], "answer": "I can barely perceive light in my right eye. My left eye is perfectly fine." },
+      { "match": ["heart", "pressure", "cholesterol"], "answer": "I take pills for my blood pressure and cholesterol, but sometimes I skip them." },
+      { "match": ["flashes", "floaters", "spots"], "answer": "No flashes of light or new floaters. Just total darkness." }
+    ],
+    "fallbackResponses": [
+      "Am I going to be permanently blind in this eye?",
+      "Please tell me you can fix this.",
+      "It's just so frightening to lose your sight instantly."
+    ],
+    "evaluationFocus": [
+      "Differentiate CRAO (painless) from Acute Glaucoma (painful)",
+      "Rule out Giant Cell Arteritis as a cause"
+    ]
+  }
+]

@@ -538,6 +538,40 @@ async function getAnalytics() {
   };
 }
 
+/* ─── Faculty Reviews ─── */
+async function saveFacultyReview(review) {
+  const payload = {
+    session_id: review.session_id,
+    reviewer_name: review.reviewer_name,
+    overall_rating: review.overall_rating,
+    overall_comment: review.overall_comment,
+    message_labels: review.message_labels || [],
+    data_quality_score: review.data_quality_score,
+    is_approved_for_training: review.is_approved_for_training || false
+  };
+
+  const rows = await fetch(buildUrl("faculty_reviews"), {
+    method: "POST",
+    headers: buildHeaders(true),
+    body: JSON.stringify(payload)
+  }).then(parseResponse);
+
+  return rows[0];
+}
+
+async function listFacultyReviews(sessionId = null) {
+  let query = "?select=*&order=created_at.desc";
+  if (sessionId) {
+    query = `?session_id=eq.${encodeURIComponent(sessionId)}&select=*&order=created_at.desc`;
+  }
+  const rows = await fetch(buildUrl("faculty_reviews", query), {
+    method: "GET",
+    headers: buildHeaders()
+  }).then(parseResponse);
+
+  return rows || [];
+}
+
 module.exports = {
   isSupabaseConfigured,
   createUser,
@@ -552,5 +586,8 @@ module.exports = {
   saveEvaluation,
   getStats,
   listSessions,
-  getAnalytics
+  getAnalytics,
+  saveFacultyReview,
+  listFacultyReviews
 };
+

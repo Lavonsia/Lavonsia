@@ -18,6 +18,8 @@ const storage = {
   getStats: activeStore.getStats,
   listSessions: activeStore.listSessions,
   getAnalytics: activeStore.getAnalytics,
+  saveFacultyReview: activeStore.saveFacultyReview,
+  listFacultyReviews: activeStore.listFacultyReviews,
 
   // User operations
   createUser: activeStore.createUser,

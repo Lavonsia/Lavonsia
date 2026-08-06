@@ -360,7 +360,7 @@ const STATIC_MIME = {
   ".jpg":  "image/jpeg",
   ".ico":  "image/x-icon"
 };
-const ALLOWED_STATIC = new Set(["index.html", "login.html", "register.html", "dashboard.html", "styles.css", "app.js", "favicon.svg", "hero-patient.png"]);
+const ALLOWED_STATIC = new Set(["index.html", "login.html", "register.html", "dashboard.html", "faculty-review.html", "styles.css", "app.js", "favicon.svg", "hero-patient.png"]);
 
 function tryServeStatic(reqPath, res) {
   const fileName = reqPath === "/" ? "index.html" : reqPath.replace(/^\//, "");
@@ -760,6 +760,68 @@ Make cases medically accurate and diverse. Return ONLY valid JSON array, no mark
         sessions: sessions.map(sanitizeSessionForAdmin),
         requestId
       }, context);
+      return;
+    }
+
+    /* ─── Faculty API ─── */
+    if (pathname === "/api/faculty/sessions") {
+      if (request.method !== "GET") { methodNotAllowed(response, context); return; }
+      if (!assertAdminAccess(request, response, context)) return;
+
+      const limit = Math.max(1, Math.min(1000, Number(url.searchParams.get("limit") || 100)));
+      const sessions = await storage.listSessions(limit);
+      const completedSessions = sessions.filter((s) => s.status === "completed" || s.lastEvaluation);
+      sendJson(response, 200, {
+        sessions: completedSessions,
+        requestId
+      }, context);
+      return;
+    }
+
+    if (pathname === "/api/faculty/reviews") {
+      if (!assertAdminAccess(request, response, context)) return;
+
+      if (request.method === "POST") {
+        const body = await parseJsonBody(request);
+        const review = await storage.saveFacultyReview(body);
+        sendJson(response, 201, { review, requestId }, context);
+        return;
+      }
+      if (request.method === "GET") {
+        const sessionId = url.searchParams.get("session_id");
+        const reviews = await storage.listFacultyReviews(sessionId);
+        sendJson(response, 200, { reviews, requestId }, context);
+        return;
+      }
+      methodNotAllowed(response, context);
+      return;
+    }
+
+    if (pathname === "/api/faculty/export") {
+      if (request.method !== "GET") { methodNotAllowed(response, context); return; }
+      if (!assertAdminAccess(request, response, context)) return;
+
+      const allReviews = await storage.listFacultyReviews();
+      const approvedReviews = allReviews.filter((r) => r.is_approved_for_training);
+
+      const sessionIds = [...new Set(approvedReviews.map((r) => r.session_id || r.sessionId))];
+      const exportedData = [];
+
+      for (const sid of sessionIds) {
+         const session = await storage.getSession(sid);
+         if (session) {
+           const faculty_review = approvedReviews.find((r) => r.session_id === sid || r.sessionId === sid);
+           exportedData.push({
+             session_id: session.id,
+             case_id: session.caseId,
+             transcript: session.messages,
+             evaluation: session.lastEvaluation,
+             faculty_review
+           });
+         }
+      }
+
+      sendJson(response, 200, { export: exportedData, requestId }, context);
       return;
     }
 

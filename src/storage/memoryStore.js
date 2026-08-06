@@ -2,6 +2,8 @@ const { randomUUID } = require("crypto");
 
 const sessions = new Map();
 const users = new Map();
+const facultyReviews = new Map();
+
 
 /* ─── Users ─── */
 
@@ -224,6 +226,21 @@ async function getAnalytics() {
   };
 }
 
+/* ─── Faculty Reviews ─── */
+async function saveFacultyReview(review) {
+  const newReview = { id: Date.now(), ...review, created_at: new Date().toISOString() };
+  facultyReviews.set(newReview.id, newReview);
+  return newReview;
+}
+
+async function listFacultyReviews(sessionId = null) {
+  let reviews = Array.from(facultyReviews.values());
+  if (sessionId) {
+    reviews = reviews.filter(r => r.session_id === sessionId);
+  }
+  return reviews.sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
+}
+
 module.exports = {
   createUser,
   getUserByEmail,
@@ -237,5 +254,8 @@ module.exports = {
   saveEvaluation,
   getStats,
   listSessions,
-  getAnalytics
+  getAnalytics,
+  saveFacultyReview,
+  listFacultyReviews
 };
+
