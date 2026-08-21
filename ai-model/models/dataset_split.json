@@ -1,0 +1,3996 @@
+{
+  "train": [
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_07815.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_12341.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_03488.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_12391.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_01483.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_05127.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11146.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_00188.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_05532.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06967.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17583.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_19951.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_15818.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_16315.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_19701.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_05523.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_14224.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18809.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_00255.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17563.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_01725.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_16477.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18477.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17646.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_14899.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_13208.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_05682.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_00409.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_12400.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_03998.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06833.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_01470.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_08294.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_20394.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17236.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_04023.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_09549.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_03518.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17644.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_14949.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_20222.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_01260.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_14982.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_10062.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11837.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18334.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11738.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_09602.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_16669.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06116.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11540.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_08851.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_05411.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_00045.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_20195.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_01735.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_09349.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11508.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_20316.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06809.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17371.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11547.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_04124.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_09074.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_12682.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_02165.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_01612.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18911.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_16103.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17960.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_07426.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17633.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11967.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_05545.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_15738.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_14271.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06548.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_15989.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_14716.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_15251.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18523.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18454.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_16526.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_03725.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_02094.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18545.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_14242.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18696.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06937.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_09993.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18997.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11594.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18914.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_08845.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_03311.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_19647.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_12342.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06090.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17968.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_00349.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_03398.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_19619.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11491.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11362.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_15209.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_14264.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_21191.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_15318.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17241.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_14017.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_14751.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_05884.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_15918.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_16789.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_16778.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_15213.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_08021.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_02531.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_09844.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_09183.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_01205.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_09932.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_21665.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_14157.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_10741.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_03791.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_10173.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06253.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_10766.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11070.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_04722.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11004.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_13352.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17693.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17530.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_03029.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_19198.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_16554.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_08953.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_10576.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_15460.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_10954.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_13919.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_09949.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_17183.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_17425.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_13444.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_12963.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_14468.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_06019.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_12070.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08385.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16916.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03837.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_00551.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_05774.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16813.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08393.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_05272.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_09544.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_17763.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03077.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08501.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16987.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04278.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08284.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_00516.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_21608.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04998.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_20638.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_10746.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04716.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_06790.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04791.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08886.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_21387.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_20274.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_07919.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_10738.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_00984.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_06511.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04458.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_10144.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_05101.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_14547.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08054.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_21537.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_10302.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08271.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_06940.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_05823.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_07249.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_15425.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_20155.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08599.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_10493.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_20983.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_09535.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_05132.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04135.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_13992.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_05062.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_19962.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04654.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_15307.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_12922.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_12856.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_12301.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_21021.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03840.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_02527.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_07882.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08869.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03603.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08022.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_07716.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_15853.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_09747.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_12352.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_09095.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_05088.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_09302.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_20410.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08292.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_21351.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16490.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04997.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16300.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03548.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_11612.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_17656.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_14423.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_09654.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16926.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04993.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_17998.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16816.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_14788.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_00273.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_14734.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16536.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_01781.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_21713.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_14975.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_07336.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16634.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_06777.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03803.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_20382.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_17325.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_10416.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_02653.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_18877.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_11707.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08083.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_09156.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_01535.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_02863.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08156.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_11746.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16775.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_15225.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_18954.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_02493.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_14309.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_11920.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_14807.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_12363.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_18282.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_06017.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_15904.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04923.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_12248.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_19078.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_06494.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_21390.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04206.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_19966.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_13730.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_08449.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_06556.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_17151.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_21296.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07153.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14202.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07746.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_13434.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_12665.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_21521.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_17087.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_16733.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_20800.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_06082.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_20980.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_09834.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_19103.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_10521.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_19956.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14495.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_09482.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_15659.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_21712.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_04974.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_19714.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_10506.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07157.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_05070.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_01411.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_04225.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_00567.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_18760.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02202.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_15207.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07111.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14802.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_18421.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02656.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_19007.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14665.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_10941.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_09528.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_20468.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_03978.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11751.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14507.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_05734.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11158.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_19544.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_03973.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02610.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11040.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11811.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14284.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_06280.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_17122.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_12991.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02576.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_19363.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14845.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_20464.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_13825.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_08162.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11235.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_12335.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_06164.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_17419.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_19061.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02471.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_20890.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_18428.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14995.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_16595.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_06337.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_16982.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_21414.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_19347.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02470.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11638.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_09466.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_12675.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_01440.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_21275.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_05874.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_03058.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_15843.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14882.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07326.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_20729.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14458.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_17135.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_01105.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_18381.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02879.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_08275.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14491.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_12631.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_13583.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_08612.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_15754.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_15256.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11457.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_17784.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14155.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_06762.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_08540.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_21327.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_01040.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_20237.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_08342.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02742.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_20498.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_12432.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02363.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_00731.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_05573.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_15334.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11892.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_10463.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14978.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07325.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_09775.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_05763.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_05043.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11179.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_13788.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02513.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07851.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_10346.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11725.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_06186.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_16123.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_06831.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_06995.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_17914.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_10525.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_12971.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_06291.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_09288.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_20411.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_08638.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_05002.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_13162.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04356.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_21230.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_08167.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_14587.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07262.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_06169.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_15414.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01100.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07941.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01875.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_05457.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_13544.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04507.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_18779.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_13146.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_14310.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_12619.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02463.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_12768.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_11992.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_06301.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_17468.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_20131.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01303.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_06016.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_19809.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_20280.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02242.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_00229.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_12271.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_18813.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_09238.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_20465.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_18588.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02755.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02098.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07472.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_12626.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_13317.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_19631.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_05870.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_18921.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04726.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_21583.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_15587.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_20244.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_08146.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02996.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_00504.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01310.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04342.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_17984.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02212.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_20478.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_09261.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02961.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07323.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_06474.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_18047.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01517.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_18932.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_17817.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07092.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02097.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04407.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_08756.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_13430.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_20627.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_21746.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01523.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_08255.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_12607.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02480.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_18773.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_19133.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_08249.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02215.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02542.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_20500.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_15087.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07733.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01058.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07574.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02338.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04285.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_10164.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_21618.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_00431.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_21695.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_20171.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02702.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04969.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_08856.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_17796.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_21545.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_14749.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04163.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_09664.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_05486.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02280.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04077.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04417.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02729.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_00748.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02158.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_17489.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_10307.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01711.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_16614.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07563.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01195.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_14687.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_15981.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_06524.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07173.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04597.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_11534.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_00487.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_06307.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07347.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_16556.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_11564.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_15655.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04078.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_09300.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07721.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_14288.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_00879.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_13959.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_10503.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_18051.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_15706.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_19066.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_05425.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_13651.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_06519.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16783.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_15574.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14265.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_10936.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04327.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_09861.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_12582.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16740.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_13221.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_00571.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_13510.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_11162.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_06459.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_12979.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_19173.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_21150.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_05480.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_17860.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04568.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_02947.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_05235.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_11728.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_15605.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_15760.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_11541.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_11724.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16833.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_17020.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16954.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14959.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_07138.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14448.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16970.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_12802.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_01994.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_20386.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_21364.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04063.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_10952.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_21739.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_07852.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04630.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_18081.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04489.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_13689.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_09755.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_11822.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_18065.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_03476.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16260.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_10870.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14655.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16799.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_18653.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_19383.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_02080.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_08533.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16611.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04751.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_21445.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16908.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_00321.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_07054.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_11117.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_02401.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_15826.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_02208.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_10344.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04019.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_03436.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_03317.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_01489.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_00757.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_10459.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04465.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_21114.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14924.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16826.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_12385.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_06001.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_19250.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_20745.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_03464.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_08291.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_07939.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_19372.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_05520.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_20499.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_01647.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_03586.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_00857.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04430.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14965.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_10689.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_02125.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_11761.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_20616.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_18140.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_18067.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_00842.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_13299.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_05374.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_00841.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_01548.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16754.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14440.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_00576.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_17945.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04700.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_17892.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_18425.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_06252.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04357.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_07804.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_00347.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_20385.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14125.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_17726.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_10819.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_12568.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_08523.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_01704.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_13570.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_10117.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04395.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14344.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_01502.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_01179.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16963.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_03628.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_00529.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_07970.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04761.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_10426.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_06045.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_17922.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_15583.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_03215.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_07688.png",
+      "class": "st_t_change"
+    }
+  ],
+  "validation": [
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06709.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_19690.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_02088.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06027.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_10895.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_09009.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_16266.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_02258.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11154.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_03500.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_15980.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_13790.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_01466.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_07915.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_10473.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_10817.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_02751.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_11185.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_19463.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_20760.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_10269.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_19288.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_04363.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18123.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_10383.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_19673.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_04548.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_00050.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_08378.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_11107.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_18228.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03946.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03038.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_12440.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_11578.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_11709.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_09708.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_11847.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16390.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03867.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_06449.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_11123.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16744.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_07358.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_12915.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16214.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16189.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04763.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_21757.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_21781.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_12993.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08227.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_07266.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_14476.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_21337.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_09209.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_02103.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03504.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_06819.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_13557.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_19085.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11167.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_03473.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_05357.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07708.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_17302.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_16212.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_20561.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_16324.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_01324.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11756.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_05862.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_20358.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07118.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_05149.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11755.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_19793.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_10792.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_03440.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07165.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_06387.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_10818.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_18078.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_10972.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_08793.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_01924.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_04371.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_15345.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_15155.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07180.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_08150.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_00391.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_12220.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_08910.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_00653.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_09078.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_10043.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_04727.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01593.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_16170.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_11831.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_17974.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07606.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_09594.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_09956.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01655.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_05001.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_03301.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_08916.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_05505.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_03017.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_02845.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01893.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_13879.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_21470.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07634.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_06402.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14739.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_20270.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_13907.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_05752.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16007.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04920.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14925.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16153.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_08498.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_05194.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_03553.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_06194.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_06483.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_17637.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_07160.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_13087.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_21048.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_08960.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_15096.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_11774.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_09908.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14890.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_15176.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_18406.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_10466.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_15889.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_08266.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_06369.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_11589.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_05926.png",
+      "class": "st_t_change"
+    }
+  ],
+  "test": [
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17084.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_12854.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06693.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_12057.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_19742.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18003.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06057.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_16462.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_20850.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17275.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_15190.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06710.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06684.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_02718.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_00856.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_01060.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_12168.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17089.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_02620.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_16011.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_18662.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_03050.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_19790.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_03995.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06698.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_06920.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_08304.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_19861.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_00825.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_03338.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/conduction_disturbance/ecg_17909.png",
+      "class": "conduction_disturbance"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_19541.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03123.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_17172.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03517.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_00299.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_06955.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_19837.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_07040.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_15420.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_16456.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_01469.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_09443.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_03289.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_06977.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_07497.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_04525.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_12252.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_14508.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_11947.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_10324.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_17667.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_18746.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_10963.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_08747.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_20334.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_06624.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_19674.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_20782.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_21530.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_15182.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/hypertrophy/ecg_06847.png",
+      "class": "hypertrophy"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_12324.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_05079.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_20184.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_15851.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_11019.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_01914.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14989.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_05096.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02586.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_03509.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_00701.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_15228.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_12249.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_19847.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_15047.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_12509.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_05494.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07610.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_17732.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_04594.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_10450.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_00455.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02033.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07813.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_12036.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_17431.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02874.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_02260.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_07306.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14083.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/myocardial_infarction/ecg_14433.png",
+      "class": "myocardial_infarction"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_05693.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07047.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_01883.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_10857.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_19440.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_05707.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_17025.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_12563.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_13413.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_06448.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_17776.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_05954.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_06260.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_11507.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_12101.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_03648.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_11064.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_14095.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_10299.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_13035.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_20180.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_16016.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_10917.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_21311.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_07483.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_15606.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_14408.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_13452.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_18567.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/normal/ecg_11800.png",
+      "class": "normal"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_07912.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_02758.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_00562.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_12955.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_18521.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_17294.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_13619.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_18403.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_18875.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_19581.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14024.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_11675.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_06366.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_02240.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_05118.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14472.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_00388.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_15399.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_07548.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_18503.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_16280.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_07624.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_09870.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_06616.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_10160.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_05736.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_13996.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_04790.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_08568.png",
+      "class": "st_t_change"
+    },
+    {
+      "path": "/home/claude/lavonsia_work/lavonsia/ecg_dataset/images/st_t_change/ecg_14085.png",
+      "class": "st_t_change"
+    }
+  ]
+}

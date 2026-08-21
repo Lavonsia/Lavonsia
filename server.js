@@ -29,8 +29,16 @@ const {
   buildPatientReply,
   evaluateSubmission,
   buildSessionSummary,
-  buildGeminiPrompt,
-  buildGeminiEvaluationPrompt
+  // NOTE: these were previously imported as buildGeminiPrompt /
+  // buildGeminiEvaluationPrompt, names that do not exist in
+  // src/services/simulator.js's exports (it exports buildPatientPrompt /
+  // buildEvaluationPrompt). That mismatch meant both destructured
+  // bindings were `undefined`, so calling them below threw
+  // "is not a function" on EVERY chat message and EVERY evaluation --
+  // i.e. the entire AI conversation + evaluation flow was broken.
+  // Fixed by importing the names that are actually exported.
+  buildPatientPrompt: buildGeminiPrompt,
+  buildEvaluationPrompt: buildGeminiEvaluationPrompt
 } = require("./src/services/simulator");
 const {
   generateGeminiReply,
@@ -58,6 +66,8 @@ const {
   GROQ_MODEL
 } = require("./src/services/groq");
 const { generateNvidiaReply, generateNvidiaJson, isNvidiaConfigured, NVIDIA_MODEL } = require("./src/services/nvidia");
+const { isEcgApiConfigured, analyzeEcgImage, isEcgApiReachable } = require("./src/services/ecgClient");
+const { retrieveGuidance } = require("./src/services/rag");
 const { storage, getStorageMode } = require("./src/storage");
 const { applyRateLimit, startCleanupTimer } = require("./src/http/rateLimiter");
 const {
@@ -426,6 +436,7 @@ const server = http.createServer(async (request, response) => {
       const openaiReady = isOpenAIConfigured();
       const groqReady = isGroqConfigured();
       const nvidiaReady = isNvidiaConfigured();
+      const ecgApiReady = await isEcgApiReachable();
       let activeProvider = "local-scripted";
       let activeModel = "local-scripted";
       
@@ -456,8 +467,39 @@ const server = http.createServer(async (request, response) => {
           openai: { available: openaiReady, model: OPENAI_MODEL },
           ollama: { available: ollamaReady, model: OLLAMA_MODEL, baseUrl: OLLAMA_BASE_URL }
         },
+        ecgApi: { available: ecgApiReady, url: config.ecgApiUrl },
         requestId
       }, context);
+      return;
+    }
+
+    /* ─── ECG Image Analysis ─── */
+    if (request.method === "POST" && pathname === "/api/ecg/analyze") {
+      if (!isEcgApiConfigured()) {
+        sendJson(response, 503, {
+          error: "ECG analysis service is not configured.",
+          detail: "Set ECG_API_URL and run the ecg-api service (see ecg-api/README or ai-model/MODEL_CARD.md).",
+          requestId
+        }, context);
+        return;
+      }
+
+      const body = await parseJsonBody(request);
+      if (!body || typeof body.imageBase64 !== "string" || !body.imageBase64.trim()) {
+        badRequest(response, context, "imageBase64 is required (a base64 string or data: URL of an ECG image).");
+        return;
+      }
+
+      try {
+        const result = await analyzeEcgImage(body.imageBase64, Boolean(body.includeVisualization));
+        sendJson(response, 200, { ...result, requestId }, context);
+      } catch (error) {
+        sendJson(response, 502, {
+          error: "ECG analysis failed",
+          detail: error.message,
+          requestId
+        }, context);
+      }
       return;
     }
 
@@ -1323,7 +1365,15 @@ Make cases medically accurate and diverse. Return ONLY valid JSON array, no mark
               : evaluation.communicationGoals,
             communicationObservations: Array.isArray(geminiEvaluation.communicationObservations)
               ? geminiEvaluation.communicationObservations
-              : evaluation.communicationObservations
+              : evaluation.communicationObservations,
+            // "mistakes" (specific mistake -> correction pairs) is always
+            // computed deterministically (see evaluateSubmission in
+            // src/services/simulator.js) rather than asked of the LLM,
+            // since it needs to line up exactly with redFlagsMissed /
+            // expectedQuestionsMissed for the report/progress-tracking
+            // features to stay consistent regardless of which AI
+            // provider (or none) produced the rest of the evaluation.
+            mistakes: evaluation.mistakes
           }
         : {
             ...evaluation,
@@ -1374,6 +1424,12 @@ Make cases medically accurate and diverse. Return ONLY valid JSON array, no mark
         .map((m) => `${m.role === "assistant" ? "Patient" : "Doctor"}: ${m.text}`)
         .join("\n");
 
+      const mistakesBlock = evaluation && Array.isArray(evaluation.mistakes) && evaluation.mistakes.length
+        ? evaluation.mistakes
+            .map((m, i) => `${i + 1}. Mistake: ${m.mistake}\n   Correction: ${m.correction}`)
+            .join("\n")
+        : "No specific mistakes recorded.";
+
       let reportContent;
 
       const reportPrompt = [
@@ -1389,6 +1445,7 @@ Make cases medically accurate and diverse. Return ONLY valid JSON array, no mark
         "6. ASSESSMENT (provisional diagnosis and clinical reasoning)",
         "7. PLAN (recommended tests, follow-up, treatment suggestions)",
         "8. CLINICAL PERFORMANCE EVALUATION (score, strengths, areas for improvement)",
+        "9. MISTAKES AND CORRECTIONS (specific mistakes made and how to correct them)",
         "",
         `Patient: ${caseStudy.name}`,
         `Age: ${caseStudy.age}`,
@@ -1410,6 +1467,9 @@ Make cases medically accurate and diverse. Return ONLY valid JSON array, no mark
           `Improvements: ${(evaluation.improvements || []).join(", ")}`,
           `Recommended Tests: ${(evaluation.recommendedTests || []).join(", ")}`,
         ].join("\n") : "No evaluation submitted yet.",
+        "",
+        "Mistakes and Corrections:",
+        mistakesBlock,
         "",
         "Return the report as clean, structured text with clear headers and bullet points.",
         "Make it look professional and clinical.",
@@ -1492,8 +1552,24 @@ Make cases medically accurate and diverse. Return ONLY valid JSON array, no mark
             `Diagnosis: ${evaluation.diagnosisSubmitted || "Not submitted"}`,
             `Correct: ${evaluation.diagnosisCorrect ? "Yes" : "No"}`,
             `Likely Diagnosis: ${evaluation.likelyDiagnosis || "N/A"}`,
+            ``,
+            `MISTAKES AND CORRECTIONS`,
+            mistakesBlock,
           ].join("\n") : "ASSESSMENT\nNo evaluation submitted.",
         ].join("\n");
+      }
+
+      const wantsDownload = ["true", "1", "yes"].includes((url.searchParams.get("download") || "").toLowerCase());
+
+      if (wantsDownload) {
+        const filename = `lavonsia-report-${session.id.slice(0, 8)}.txt`;
+        response.writeHead(200, {
+          "Content-Type": "text/plain; charset=utf-8",
+          "Content-Disposition": `attachment; filename="${filename}"`,
+          "X-Request-Id": requestId
+        });
+        response.end(reportContent);
+        return;
       }
 
       sendJson(response, 200, {
@@ -1509,10 +1585,14 @@ Make cases medically accurate and diverse. Return ONLY valid JSON array, no mark
           score: evaluation.score,
           diagnosisCorrect: evaluation.diagnosisCorrect,
           diagnosisSubmitted: evaluation.diagnosisSubmitted,
-          likelyDiagnosis: evaluation.likelyDiagnosis
+          likelyDiagnosis: evaluation.likelyDiagnosis,
+          mistakes: evaluation.mistakes || [],
+          strengths: evaluation.strengths || [],
+          improvements: evaluation.improvements || []
         } : null,
         messages: session.messages,
         sessionId: session.id,
+        downloadUrl: `/api/sessions/${session.id}/report?download=true`,
         requestId
       }, context);
       return;

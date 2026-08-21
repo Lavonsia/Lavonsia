@@ -1,0 +1,9 @@
+{
+  "classes": [
+    "conduction_disturbance",
+    "hypertrophy",
+    "myocardial_infarction",
+    "normal",
+    "st_t_change"
+  ]
+}
